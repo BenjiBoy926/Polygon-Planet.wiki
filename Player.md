@@ -1,0 +1,1 @@
+The player can shoot and move and block
