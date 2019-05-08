@@ -1,3 +1,11 @@
+## Contents
+
+1. [Basics](#PlayerShield)
+2. [Shield durability](#ShieldDurability)
+3. [Shield break](#ShieldBreak)
+4. [Shield restore](#ShieldRestore)
+5. [Shield bash](#ShieldBash)
+
 # PlayerShield
 
 The Player's shield faces *opposite* the mouse pointer.  The shield *automatically* blocks attacks
