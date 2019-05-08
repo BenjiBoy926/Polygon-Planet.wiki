@@ -1,4 +1,4 @@
-## PlayerGun
+# PlayerGun
 The Player aims towards the mouse.  Repeatedly click to shoot.
 
 ![Player shooting drawing](resources/shooting-drawing.png)
@@ -20,6 +20,6 @@ Hold down the left mouse button to charge up an attack, and release when charged
 - Charge shot takes up more than one ammo
 - Charge shot forces the player back away from the shot
 
-Releasing the mouse button early simply fires an ordinary shot. This move also counts as a shield bash in the opposite direction.  For more information on the shield bash, click [here](#Shield)
+Releasing the mouse button early simply fires an ordinary shot. This move also counts as a shield bash in the opposite direction.  For more information on the shield bash, click [here](PlayerShield)
 
 ![Player charge shot drawing](resources/charge-shot.png)

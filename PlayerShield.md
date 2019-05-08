@@ -1,4 +1,4 @@
-## PlayerShield
+# PlayerShield
 
 The Player's shield faces *opposite* the mouse pointer.  The shield *automatically* blocks attacks
 
@@ -18,7 +18,7 @@ The shield has a durability limit
 The shield breaks if the shield durability is reduced to zero
 
 - While shield is broken, projectiles cannot be blocked
-- While shield is broken, the Player moves faster (for more on Player movment, click [here](#Movement))
+- While shield is broken, the Player moves faster (for more on Player movment, click [here](PlayerMovement))
 
 ![Player shield breaks]()
 
