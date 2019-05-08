@@ -15,6 +15,8 @@ If you have ever played the video game *Bloodborne* from the *Soulsborne* series
 
 ![Player ammo reduces drawing](resources/ammo-reduce-drawing.png)
 
+---
+
 ![Player ammo replenishes drawing](resources/ammo-regenerate-drawing.png)
 
 ## ChargeShot
