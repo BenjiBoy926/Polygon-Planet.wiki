@@ -3,6 +3,8 @@ The Player aims towards the mouse.  Repeatedly click to shoot.
 
 ![Player shooting drawing](resources/shooting-drawing.png)
 
+## Ammo
+
 Each shot reduces the Player's ammo
 - Ammo replenishes automatically over time while the Player is not shooting
 - Ammo replenishes quickly
@@ -15,11 +17,13 @@ If you have ever played the video game *Bloodborne* from the *Soulsborne* series
 
 ![Player ammo replenishes drawing](resources/ammo-regenerate-drawing.png)
 
+## ChargeShot
+
 Hold down the left mouse button to charge up an attack, and release when charged to release a charged shot
 
 - Charge shot takes up more than one ammo
 - Charge shot forces the player back away from the shot
 
-Releasing the mouse button early simply fires an ordinary shot. This move also counts as a shield bash in the opposite direction.  For more information on the shield bash, click [here](PlayerShield)
+Releasing the mouse button early simply fires an ordinary shot. This move also counts as a shield bash in the opposite direction.  For more information on the shield bash, click [here](PlayerShield#ShieldBash)
 
 ![Player charge shot drawing](resources/charge-shot.png)

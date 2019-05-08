@@ -6,6 +6,8 @@ The Player's shield faces *opposite* the mouse pointer.  The shield *automatical
 
 ![Player shield block]()
 
+## ShieldDurability
+
 The shield has a durability limit
 
 - Shield durability reduces in proportion to the strength of the projectile deflected
@@ -15,10 +17,12 @@ The shield has a durability limit
 
 ![Player shield durability replenish]()
 
+## ShieldBreak
+
 The shield breaks if the shield durability is reduced to zero
 
 - While shield is broken, projectiles cannot be blocked
-- While shield is broken, the Player moves faster (for more on Player movment, click [here](PlayerMovement))
+- While shield is broken, the Player moves faster (for more on Player movment, click [here](PlayerMovement#MovementSpeeds))
 
 ![Player shield breaks]()
 
@@ -26,8 +30,12 @@ The shield breaks if the shield durability is reduced to zero
 
 ![Player increase movement speed while shield broken]()
 
+## ShieldRestore
+
 Player shield is restored again once shield durability is completely filled up
 
 ![Player shield is restored]()
+
+## ShieldBash
 
 The Player can perform a shield bash attack by launching a charge shot and hitting an enemy with the shield during the blowback
