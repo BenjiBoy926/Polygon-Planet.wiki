@@ -21,14 +21,14 @@ The shield has a durability limit
 
 The shield breaks if the shield durability is reduced to zero
 
-- While shield is broken, projectiles cannot be blocked
-- While shield is broken, the Player moves faster (for more on Player movment, click [here](PlayerMovement#MovementSpeeds))
+- While the shield is broken, projectiles cannot be blocked
+- While the shield is broken, the Player moves faster (for more on Player movement speeds, click [here](PlayerMovement#MovementSpeeds))
 
 ![Player shield breaks]()
 
-![Player cannot block while shield is broken]()
+![Player cannot block while the shield is broken]()
 
-![Player increase movement speed while shield broken]()
+![Player increase movement speed while the shield is broken]()
 
 ## ShieldRestore
 
