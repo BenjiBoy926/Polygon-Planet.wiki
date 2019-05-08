@@ -1,3 +1,9 @@
+## Contents
+
+1. [Basics](#PlayerGun)
+2. [Gun ammo](#Ammo)
+3. [Charged shot](#ChargeShot)
+
 # PlayerGun
 The Player aims towards the mouse.  Repeatedly click to shoot.
 
