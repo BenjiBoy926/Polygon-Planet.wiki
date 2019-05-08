@@ -4,7 +4,7 @@ The Player's shield faces *opposite* the mouse pointer.  The shield *automatical
 
 ![Player shield orientation](resources/shield-orientation.png)
 
-![Player shield block]()
+![Player shield block](resources/shield-block.png)
 
 ## ShieldDurability
 
@@ -13,9 +13,9 @@ The shield has a durability limit
 - Shield durability reduces in proportion to the strength of the projectile deflected
 - Shield durability automatically replenishes over time
 
-![Player shield durability reduction]()
+![Player shield durability reduction](resources/shield-durability-reduction.png)
 
-![Player shield durability replenish]()
+![Player shield durability replenish](resources/shield-durability-regeneration.png)
 
 ## ShieldBreak
 
@@ -24,9 +24,9 @@ The shield breaks if the shield durability is reduced to zero
 - While the shield is broken, projectiles cannot be blocked
 - While the shield is broken, the Player moves faster (for more on Player movement speeds, click [here](PlayerMovement#MovementSpeeds))
 
-![Player shield breaks]()
+![Player shield breaks](resources/shield-break.png)
 
-![Player cannot block while the shield is broken]()
+![Player cannot block while the shield is broken](resources/shield-is-broken.png)
 
 ![Player increase movement speed while the shield is broken]()
 
