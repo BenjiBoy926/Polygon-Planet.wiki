@@ -1,9 +1,10 @@
 # Welcome to the Polygon-Planet wiki!
 ## Contents
 1. [Player](https://github.com/BenjiBoy926/Polygon-Planet/wiki/Player)
-	1. [Movement](https://github.com/BenjiBoy926/Polygon-Planet/wiki/Player#movement)
-	2. [Gun](https://github.com/BenjiBoy926/Polygon-Planet/wiki/Player#gun)
-	3. [Shield](https://github.com/BenjiBoy926/Polygon-Planet/wiki/Player#shield)
+	1. [Movement](https://github.com/BenjiBoy926/Polygon-Planet/wiki/PlayerMovement)
+	2. [Gun](https://github.com/BenjiBoy926/Polygon-Planet/wiki/PlayerGun)
+	3. [Shield](https://github.com/BenjiBoy926/Polygon-Planet/wiki/PlayerShield)
+	4. [Health](https://github.com/BenjiBoy926/Polygon-Planet/wiki/PlayerHealth)
 2. [Enemy](https://github.com/BenjiBoy926/Polygon-Planet/wiki/Enemy)
 
 ## Organization
