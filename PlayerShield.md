@@ -36,14 +36,16 @@ The shield breaks if the shield durability is reduced to zero
 
 ---
 
-![Player increase movement speed while the shield is broken]()
+![Player increase movement speed while the shield is broken](resources/shield-is-broken-movement.png)
 
 ## ShieldRestore
 
 Player shield is restored again once shield durability is completely filled up
 
-![Player shield is restored]()
+![Player shield is restored](resources/shield-return.png)
 
 ## ShieldBash
 
-The Player can perform a shield bash attack by launching a charge shot and hitting an enemy with the shield during the blowback
+The Player can perform a shield bash attack by launching a charge shot and hitting an enemy with the shield during the blowback.  For more on the charged shot, click [here](PlayerGun#ChargeShot)
+
+![Player shield hits an enemy](resources/shield-bash.png)
