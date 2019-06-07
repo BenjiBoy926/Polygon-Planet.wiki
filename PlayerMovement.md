@@ -1,3 +1,8 @@
+## Contents
+
+1. [Basics](#PlayerMovement)
+2. [Movement speeds](#MovementSpeeds)
+
 # PlayerMovement
 
 Player movement is lightweight and snappy, allowing movement in all four directions.  Move using ASDF of arrow keys
