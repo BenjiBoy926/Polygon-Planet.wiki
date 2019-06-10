@@ -27,7 +27,7 @@ If you have ever played the video game *Bloodborne* from the *Soulsborne* series
 
 ## ChargeShot
 
-Hold down the left mouse button to charge up an attack, and release when charged to release powerful a charged shot
+Hold down the left mouse button to charge up an attack, and release when charged to launch powerful a charged shot
 
 - Charge shot takes up more than one ammo
 - Charge shot forces the player back away from the shot
