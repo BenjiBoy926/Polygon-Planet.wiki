@@ -29,4 +29,4 @@ It's up to the player to decide how they want to approach each enemy phase:
 ### Risk play:
 ![Risk strategy](resources/risk-strategy.png)
 
-
+The player can use either of these approaches to fighting or any mixture of the two approaches
