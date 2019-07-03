@@ -5,7 +5,7 @@
 3. [Shield](https://github.com/BenjiBoy926/Polygon-Planet/wiki/PlayerShield)
 4. [Health](https://github.com/BenjiBoy926/Polygon-Planet/wiki/PlayerHealth)
 
-## Summary
+## Synopsis
 The player in Polygon Planet can do three things: 
 - Move
 - Shoot bullets
