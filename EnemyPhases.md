@@ -11,7 +11,7 @@ During the defense phase, the enemy attacks very little if at all, but takes les
 It's up to the player to decide how they want to approach each enemy phase:
 
 1. Safe play - the player slowly chips away at the enemy's health, then focuses on dodging and blocking while the enemy is attacking
-2. Risk play - the player conserves ammo while waiting for the attack phase, then unleashes a volley on the enemy's weak points
+2. Risk play - the player conserves ammo while waiting for the attack phase, then unleashes a volley on the enemy's exposed weak points
 
 ### Safe play:
 ![Safe strategy](resources/safe-strategy.png)
