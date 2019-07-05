@@ -19,4 +19,10 @@ It's up to the player to decide how they want to approach each enemy phase:
 ### Risk play:
 ![Risk strategy](resources/risk-strategy.png)
 
-The player can use either of these approaches to fighting or any mixture of the two approaches
+The player can use either of these approaches or any mixture of the two approaches
+
+## Weaknesses
+
+When an enemy has exposed weaknesses during the attack phase, those weaknesses should be along the line of sight to emphasize high-risk high-reward enemy design
+
+![Enemy weakness placement](resources/enemy-weakness-placement.png)
