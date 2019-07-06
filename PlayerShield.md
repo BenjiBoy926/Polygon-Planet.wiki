@@ -3,7 +3,7 @@
 1. [Basics](#PlayerShield)
 2. [Shield durability](#ShieldDurability)
 3. [Shield break](#ShieldBreak)
-4. [Shield restore](#ShieldRestore)
+4. [Parry](#Parry)
 5. [Shield bash](#ShieldBash)
 
 # PlayerShield
@@ -46,14 +46,33 @@ The shield breaks if the shield durability is reduced to zero
 
 ![Player increase movement speed while the shield is broken](resources/shield-is-broken-movement.png)
 
-## ShieldRestore
-
 Player shield is restored again once shield durability is completely filled up
 
 ![Player shield is restored](resources/shield-return.png)
+
+## Parry
+
+The shield glows for a split second after the Player fires the gun.  Projectiles blocked within this split-second window are *parried*
+
+- Parried projectiles are reflected back at the attacker.  
+- Parried projectiles do not reduce the shield's durability
+
+![Player shield glow](resources/shield-glow.png)
+
+---
+
+![Player shield parry](resources/shield-parry.png)
+
+The shield maintains the parry state for a short time after parrying each bullet.  Using this mechanic, Players can chain together multiple parries.
+
+![Player parry chain](resources/parry-chain.png)
 
 ## ShieldBash
 
 The Player can perform a shield bash attack by launching a charge shot and hitting an enemy with the shield during the blowback.  For more on the charged shot, click [here](PlayerGun#ChargeShot)
 
 ![Player shield hits an enemy](resources/shield-bash.png)
+
+All attacks blocked during the shield bash are parried.  For more information on parrying, see [this](#Parry) section above.
+
+![Player shield bash parry](resources/shield-bash-parry.png)
